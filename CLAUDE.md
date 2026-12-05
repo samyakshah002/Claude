@@ -105,7 +105,13 @@ research/
   overwriting the earlier thesis, so I can see how views changed.
 - Commit work to git with a clear message.
 
-## 10. Hard limits
+## 10. Scheduled agents
+
+- **Daily Market Brief** — weekdays ~6:45 am ET. Instructions: `agents/daily-brief.md`.
+  Output: `research/daily/YYYY-MM-DD.md`, ideas logged in `research/recommendations-log.md`,
+  pushed to branch `claude/daily-briefs`.
+
+## 11. Hard limits
 
 - **Research only. Never place trades** or set up anything that could trade on my behalf.
 - **Never send emails, messages or share files without my explicit OK.**
@@ -136,3 +142,4 @@ Claude should improve this file as we work together:
 - 2026-12-05 — Corrected profile: I'm 20, a US student, not 50/retiring at 55.
   Goal is to learn investing well; market is US stocks & ETFs only; Claude explains
   concepts as it goes. Removed India investments and retirement-at-55 framing.
+- 2026-12-05 — Added Daily Market Brief agent (3 stock ideas, headlines, macro).
