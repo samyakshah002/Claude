@@ -107,7 +107,7 @@ research/
 
 ## 10. Scheduled agents
 
-- **Daily Market Brief** — weekdays ~6:45 am ET. Instructions: `agents/daily-brief.md`.
+- **Daily Market Brief** — weekdays, ready by ~8 am ET. Instructions: `agents/daily-brief.md`.
   Output: `research/daily/YYYY-MM-DD.md`, ideas logged in `research/recommendations-log.md`,
   pushed to branch `claude/daily-briefs`.
 
@@ -143,3 +143,4 @@ Claude should improve this file as we work together:
   Goal is to learn investing well; market is US stocks & ETFs only; Claude explains
   concepts as it goes. Removed India investments and retirement-at-55 framing.
 - 2026-12-05 — Added Daily Market Brief agent (3 stock ideas, headlines, macro).
+- 2026-12-05 — Moved Daily Market Brief to ~8 am ET.

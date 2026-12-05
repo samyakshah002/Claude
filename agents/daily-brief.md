@@ -1,6 +1,6 @@
 # Daily Market Brief — agent instructions
 
-Runs every US weekday morning (~6:45 am ET, before the open). Read `CLAUDE.md` first:
+Runs every US weekday morning (starts 7:43 am ET, ready around 8 am, before the 9:30 open). Read `CLAUDE.md` first:
 its rules (Jain screen, sourcing, teaching style, hard limits) apply to everything here.
 
 ## Output
