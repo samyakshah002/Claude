@@ -5,11 +5,33 @@ its rules (Jain screen, sourcing, teaching style, hard limits) apply to everythi
 
 ## Output
 
-One file: `research/daily/YYYY-MM-DD.md` (today's date, ET). Use this structure:
+One file: `research/daily/YYYY-MM-DD.md` (today's date, ET).
 
+### Format rules (user preference)
+- **Bullet points under headings and subheadings — no long paragraphs.**
+- Bullets should be full, informative sentences or phrases (not one-word fragments),
+  but trimmed: say each point once, cut filler. Use sub-bullets for detail.
+- Keep all important content: numbers, sources, assumptions, risks, caveats.
+- Short source line in *italics* at the end of each subsection; full links in "Sources".
+- Separate major sections and each stock idea with `---`.
+
+### Structure
 ```markdown
 # Daily Market Brief — <Weekday, Month D, YYYY>
-> Data as of <previous close / time>. Educational research, not financial advice.
+> Data as of … Educational research, not financial advice. (+ data-quality note if needed)
+
+## 1. Market headlines
+### Index closes · ### Rates, dollar and commodities · ### Top stories · ### Week ahead
+## 2. Macro update
+### The Fed · ### Latest data · ### Global · ### Big picture
+## 3. Three stock ideas
+### Idea N — TICKER · Company · Sector
+**Snapshot:** price · market cap
+#### Business · #### Fundamentals · #### Valuation range · #### Why now
+#### Risks — and what breaks the thesis · #### Jain screen · #### Verdict
+## 4. Today's lesson
+## Sources
+```
 
 ## 1. Market headlines
 ## 2. Macro update

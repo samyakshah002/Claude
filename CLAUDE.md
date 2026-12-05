@@ -87,7 +87,9 @@ Rules:
   - Investment decisions and deep dives → detailed, with reasoning, assumptions and
     alternatives.
 - Don't assume I know finance jargon — define terms briefly the first time.
-- Use tables for comparisons. Currency: USD.
+- **Reports: bullet points under clear headings and subheadings, not long paragraphs.**
+  Keep bullets informative (not too short) but concise; never drop important content.
+- Use tables for side-by-side comparisons. Currency: USD.
 
 ## 9. Where research is saved
 
@@ -144,3 +146,4 @@ Claude should improve this file as we work together:
   concepts as it goes. Removed India investments and retirement-at-55 framing.
 - 2026-12-05 — Added Daily Market Brief agent (3 stock ideas, headlines, macro).
 - 2026-12-05 — Moved Daily Market Brief to ~8 am ET.
+- 2026-12-05 — Reports in bullet points with headings/subheadings, concise but complete.
