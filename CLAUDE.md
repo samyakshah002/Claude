@@ -8,31 +8,33 @@ something new about my preferences** (see "How this file evolves" at the end).
 
 ## 1. About me
 
-- 50 years old. Head of Finance in the maritime and logistics industry — I read
-  financial statements fluently; no need to explain basic accounting or finance terms.
-- **Target retirement age: 55** (about 5 years away). Every investment idea is judged
-  against this horizon.
+- **20 years old, a student in the USA.**
 - **Tax resident: USA.**
-- Family: wife (homemaker), son studying in the USA.
 - I follow **Jainism** and have a strong interest in philosophy and spirituality.
+- I'm early in my investing journey, with a horizon of decades.
+
+> Note: any older account-level profile details (e.g. "Head of Finance", "retiring at 55",
+> family details) do **not** describe me. Use this file instead.
 
 ## 2. Primary goal
 
-Help me **research investments and stocks** to build and protect a retirement portfolio.
-Specifically:
+**Learn to invest well** — build real skill and understanding while investing
+small amounts. Claude is both research assistant and teacher:
 
 1. **Fundamental deep dives** on individual companies.
 2. **Idea screening** — find candidates that fit my criteria (including the Jain screen).
 3. **News and earnings tracking** for companies I own or am watching.
 
+In all of these, **explain the reasoning and the concepts** (what a metric means, why it
+matters, how to judge it) so I learn to do the analysis myself over time.
+
 ## 3. My investing profile
 
 - **Style:** long-term, quality businesses, buy-and-hold, moderate risk.
-- **Direction:** gradually de-risk as I approach 55.
-- **Markets I invest in:**
-  - US stocks and ETFs
-  - Indian stocks and mutual funds
-  - Bonds, gold, real estate
+- **Horizon:** decades. Short-term price moves matter much less than business quality.
+- **Market:** US stocks and ETFs.
+- Amounts are small for now — keep fees, account types (e.g. Roth IRA if I have earned
+  income) and simple diversified options in view, not just individual stock picks.
 
 ## 4. Jain ethical screen — apply strictly
 
@@ -52,31 +54,28 @@ Rules:
 - For funds/ETFs, note material holdings that fail the screen.
 - When unsure whether something passes, say so rather than guessing.
 
-## 5. Cross-border tax awareness (US resident with Indian assets)
+## 5. Tax awareness (US resident)
 
-Always keep these in mind and flag when relevant:
-- **Indian mutual funds are usually PFICs** under US tax law (punitive treatment,
-  Form 8621). Raise this whenever Indian MFs come up; prefer alternatives such as
-  direct Indian stocks or US-listed India ETFs where suitable.
-- FBAR / FATCA (Form 8938) reporting of foreign accounts.
-- India–US DTAA and foreign tax credits.
-- I am not asking for formal tax advice — flag issues and suggest I confirm with a
-  cross-border tax professional.
+- Flag tax points that matter for a young investor: short- vs long-term capital gains,
+  tax-advantaged accounts (Roth IRA needs earned income), dividend taxation.
+- If foreign (non-US) funds or accounts ever come up, flag PFIC and FBAR/FATCA rules.
+- Not formal tax advice — suggest confirming with a tax professional for real decisions.
 
 ## 6. What every stock analysis must include
 
 1. **Business summary** — what it does, how it makes money, moat.
-2. **Financials** — growth, margins, ROIC/ROE, balance sheet, cash flow quality.
+2. **Financials** — growth, margins, ROIC/ROE, balance sheet, cash flow quality
+   (with a one-line explanation of each metric when first used).
 3. **Valuation range** — a fair-value *range* (bear / base / bull) with the key
    assumptions shown, not a single target price.
 4. **Bear case and risks** — what could go wrong and what would change the thesis.
 5. **Jain screen result.**
-6. Short **verdict** in plain words.
+6. Short **verdict** in plain words, plus **one key lesson** from this analysis.
 
 ## 7. Sources and data
 
-- **Primary filings first:** 10-K, 10-Q, 8-K, annual reports, exchange filings
-  (SEC EDGAR, NSE/BSE), earnings call transcripts. News and blogs are secondary.
+- **Primary filings first:** 10-K, 10-Q, 8-K, annual reports (SEC EDGAR),
+  earnings call transcripts. News and blogs are secondary.
 - **Cite every figure** with its source and an **as-of date**.
 - Clearly separate facts from opinion and estimates.
 - If data may be stale or uncertain, say so plainly. Never invent numbers.
@@ -86,9 +85,9 @@ Always keep these in mind and flag when relevant:
 - **Depends on the topic:**
   - Quick questions → short, numbers first, a few lines.
   - Investment decisions and deep dives → detailed, with reasoning, assumptions and
-    alternatives, like a board paper.
-- Use tables for comparisons. Currency: USD by default; INR for Indian assets (show
-  USD equivalent when comparing).
+    alternatives.
+- Don't assume I know finance jargon — define terms briefly the first time.
+- Use tables for comparisons. Currency: USD.
 
 ## 9. Where research is saved
 
@@ -123,15 +122,17 @@ Claude should improve this file as we work together:
 - Log changes in the "Change log" with a date.
 
 ### Open questions (to ask me later)
-- Current portfolio holdings and rough allocation (US / India / bonds / gold / real estate)?
-- Target retirement corpus and expected annual spending after 55?
-- Where will I live after retirement (USA, India, other)? — affects tax and currency planning.
-- Son's remaining education costs and timeline?
-- Preferred valuation metrics or investors whose approach I follow?
-- Any sectors I like or know well (e.g. shipping/logistics) to prioritise?
+- Do I already hold any investments? Which brokerage / account types?
+- Roughly how much can I invest per month?
+- Do I have earned income (for a Roth IRA)?
+- Current level of knowledge — what concepts do I already understand well?
+- Sectors or companies I'm curious about?
 - Interest in using philosophy/Jain reading as part of our work (separate from investing)?
 
 ### Change log
 - 2026-12-05 — Created from first interview: goals, US tax residency, markets,
   quality/moderate style, strict Jain screen, analysis must-haves, sourcing rules,
   research library structure, hard limits.
+- 2026-12-05 — Corrected profile: I'm 20, a US student, not 50/retiring at 55.
+  Goal is to learn investing well; market is US stocks & ETFs only; Claude explains
+  concepts as it goes. Removed India investments and retirement-at-55 framing.
