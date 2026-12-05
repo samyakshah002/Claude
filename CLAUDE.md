@@ -146,4 +146,5 @@ Claude should improve this file as we work together:
   concepts as it goes. Removed India investments and retirement-at-55 framing.
 - 2026-12-05 — Added Daily Market Brief agent (3 stock ideas, headlines, macro).
 - 2026-12-05 — Moved Daily Market Brief to ~8 am ET.
+- 2026-12-05 — Allowed SEC hosts (www/data/efts.sec.gov) in the environment; briefs use SEC data.
 - 2026-12-05 — Reports in bullet points with headings/subheadings, concise but complete.

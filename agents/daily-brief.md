@@ -91,6 +91,17 @@ means, why yields move growth stocks, how to read a guidance cut).
 
 ## Sources and accuracy
 
+### SEC data (allowed in this environment)
+- Use SEC directly for fundamentals; always send a User-Agent header, e.g.
+  `curl -A "DailyBriefResearch research-bot" ...`.
+- Find the CIK: `https://www.sec.gov/files/company_tickers.json`.
+- Structured financials (revenue, operating income, cash flow, debt, equity, shares):
+  `https://data.sec.gov/api/xbrl/companyfacts/CIK##########.json` (10-digit CIK).
+- Filing list: `https://data.sec.gov/submissions/CIK##########.json`; full-text search via
+  `efts.sec.gov`.
+- Use these to **calculate ROIC, ROE, margins and 5-year averages yourself** (mark as calc)
+  instead of writing n/a.
+
 - Use web search for prices, news and data; SEC EDGAR filings and company earnings
   releases for fundamentals. Cite every figure with source and date.
 - Never invent numbers. If a figure can't be verified, say "n/a" and why.
